@@ -1,7 +1,7 @@
 import streamlit as st
 from groq import Groq
 
-key = st.secrets[key]
+key = st.secrets[api_key]
 
 client = Groq(api_key=key)
 
